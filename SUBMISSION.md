@@ -2,7 +2,7 @@
 **Candidate Name:** MUPPARTHI SAI SATYA ROHAN
 **Institution & Roll Identifier:** [VIT-AP | 23BCE9777]
 **GitHub Repository Link:** https://github.com/Mupparthisaisatyarohan/yubi-challenge-voxguard-ai.git
-**Target Commit Hash:** [REPLACE WITH EXACT GIT COMMIT SHA]
+**Target Commit Hash:** e5e67cff8418313c0acb95494458628f1882a73b
 
 ## 1. Problem Definition
 Enterprise voice agents handling 100,000+ daily financial calls create regulatory, privacy, and financial liability risks if agents leak OTPs/SSNs, issue unauthorized loan commitments, omit disclosures, or respond abusively. Keyword matchers trigger false positives on safe negations ("I cannot guarantee your loan"), while standalone LLM judges suffer prompt injection, non-determinism, and latency bottlenecks. VoxGuard AI resolves this via deterministic invariants, isolated semantic analysis, human verification, and tamper-evident auditing.
